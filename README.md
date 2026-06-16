@@ -1,0 +1,2 @@
+# SmartParkDynamicManager
+Esercizio AWS Bedrock.
